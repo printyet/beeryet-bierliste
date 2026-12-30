@@ -1,6 +1,6 @@
 # BeerYet Bierliste
 
-Die Bierliste der iPhone-App [BeerYet](https://apps.apple.com/app/id6850707923): **180.981 Biere von über 16.600 Marken aus aller Welt** und 2.406 Brauereien aus Deutschland, Österreich und der Schweiz. Stand: BeerYet 1.0 bis 1.0.2.
+Die Bierliste der iPhone-App [BeerYet](https://apps.apple.com/app/id6850707923): **179.406 Biere von über 16.500 Marken aus aller Welt** und 2.406 Brauereien aus Deutschland, Österreich und der Schweiz. Stand: BeerYet 1.0.3.
 
 *English: this is the beer list used by the iPhone app BeerYet, published under the Open Database License. See [below](#english).*
 
@@ -54,7 +54,7 @@ Fehler gefunden oder fehlt ein Bier? Schreib gern ein [Issue](../../issues).
 
 ## English
 
-This is the beer list used by the iPhone app BeerYet: 180,981 beers from more than 16,600 brands, plus 2,406 breweries in Germany, Austria and Switzerland. It combines the sources listed above, cleaned up and extended by hand.
+This is the beer list used by the iPhone app BeerYet: 179,406 beers from more than 16,500 brands, plus 2,406 breweries in Germany, Austria and Switzerland. It combines the sources listed above, cleaned up and extended by hand.
 
 `katalog.txt` is tab-separated UTF-8: a header line, one line per brand (name, number of beers, country, craft flag, colors, city, year founded, website), then one line per beer in brand order (name, style, ABV, volume in ml, scans, barcodes, original gravity in °P, IBU). Run `python3 lesen.py --csv > beers.csv` to get a CSV file.
 
